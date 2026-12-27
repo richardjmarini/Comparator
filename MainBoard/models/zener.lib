@@ -1,0 +1,13 @@
+* Zener diode
+
+.subckt ZENER A K PARAMS: vclamp= 9.3
+.model DZener D (
++ IS=1e-14
++ N=1 
++ RS=5 
++ BV={vclamp} 
++ IBV=5m 
++ CJO=50p
++ )
+D1 A K DZener
+.ends ZENER
