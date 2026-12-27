@@ -8,6 +8,7 @@
 		(title "Discrete Comparator")
 		(date "2026-02-25")
 		(rev "0.1")
+		(company "R-mods")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -2229,9 +2230,9 @@
 		)
 		(uuid "4a86bc94-057a-4c24-9a3d-1ada699093ff")
 	)
-	(text ".options method=gear gmin=1e-9 cshunt=1e-12 \n.options reltol=1e-2 abstol=1e-9 vntol=1e-6 \n.options itl1=300 itl4=300 \n.tran 20us 1s 0 20us\n.control\nrun\nplot V(\"/Input-1\") V(\"/Threshold-1\") V(\"/Output-1\") V(\"/InvertedOutput-1\") title \"Comparator-1 Output\" \nplot V(\"/Input-2\") V(\"/Threshold-2\") V(\"/Output-2\") V(\"/InvertedOutput-2\") title \"Comparator-2 Output\" \n.endc"
+	(text ".options method=gear gmin=1e-9 cshunt=1e-12 \n.options reltol=1e-2 abstol=1e-9 vntol=1e-6 \n.tran 20us 1s 0 20us\n.control\nrun\nplot V(\"/Input-1\") V(\"/Threshold-1\") V(\"/Output-1\") V(\"/InvertedOutput-1\") title \"Comparator-1 Output\" \nplot V(\"/Input-2\") V(\"/Threshold-2\") V(\"/Output-2\") V(\"/InvertedOutput-2\") title \"Comparator-2 Output\" \n.endc"
 		(exclude_from_sim no)
-		(at 115.824 139.192 0)
+		(at 113.538 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9343,7 +9344,7 @@
 		(at 29.21 168.91 270)
 		(mirror x)
 		(unit 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp yes)
