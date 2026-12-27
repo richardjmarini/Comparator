@@ -5899,7 +5899,6 @@
 	(symbol
 		(lib_id "Transistor_BJT:BC557")
 		(at 223.52 52.07 0)
-		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5907,7 +5906,7 @@
 		(dnp no)
 		(uuid "2bdc9659-e77d-426f-9155-c0caa17ffbb1")
 		(property "Reference" "Q16"
-			(at 217.932 49.784 0)
+			(at 217.932 54.356 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5916,7 +5915,7 @@
 			)
 		)
 		(property "Value" "BC557"
-			(at 229.108 49.276 90)
+			(at 229.108 54.864 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5925,7 +5924,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 228.6 50.165 0)
+			(at 228.6 53.975 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11342,7 +11341,6 @@
 	(symbol
 		(lib_id "Transistor_BJT:BC557")
 		(at 224.79 111.76 0)
-		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11350,7 +11348,7 @@
 		(dnp no)
 		(uuid "d9afba93-f827-4760-a66d-ac93432cdfbc")
 		(property "Reference" "Q32"
-			(at 231.14 108.712 0)
+			(at 231.14 114.808 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11359,7 +11357,7 @@
 			)
 		)
 		(property "Value" "BC557"
-			(at 229.87 107.442 0)
+			(at 229.87 116.078 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11368,7 +11366,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 229.87 109.855 0)
+			(at 229.87 113.665 0)
 			(effects
 				(font
 					(size 1.27 1.27)
