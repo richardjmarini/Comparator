@@ -3117,7 +3117,7 @@
 			(uuid "ccc0d775-f4f2-40d0-a87b-4d7dd8c33f46")
 		)
 		(instances
-			(project ""
+			(project "MainBoard"
 				(path "/352c6875-c6d9-4d1a-ab6d-2f7b57ab28ef/a32d4096-98d0-4ae1-9e53-91c41f554141"
 					(reference "#FLG01")
 					(unit 1)

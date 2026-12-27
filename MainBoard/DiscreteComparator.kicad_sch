@@ -3371,7 +3371,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "Rtot=10k w=0.3"
+		(property "Sim.Params" "Rtot=10k w=0.95"
 			(at 67.31 64.77 0)
 			(effects
 				(font
