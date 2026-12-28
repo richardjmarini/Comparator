@@ -5044,7 +5044,7 @@
 			)
 		)
 	)
-	(global_label "SIG_NORM_B"
+	(global_label "SIG_NORM_A"
 		(shape input)
 		(at 129.54 54.61 270)
 		(fields_autoplaced yes)
@@ -5056,7 +5056,7 @@
 		)
 		(uuid "3774ef24-1f20-42c4-bedb-2a8beaa0de1f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.54 69.2671 90)
+			(at 129.54 69.0857 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5352,7 +5352,7 @@
 			)
 		)
 	)
-	(global_label "SIG_NORM_B"
+	(global_label "SIG_NORM_A"
 		(shape input)
 		(at 77.47 80.01 90)
 		(fields_autoplaced yes)
@@ -5364,7 +5364,7 @@
 		)
 		(uuid "fdaa922b-9936-491d-8926-8c181d264ff2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.47 65.3529 90)
+			(at 77.47 65.5343 90)
 			(effects
 				(font
 					(size 1.27 1.27)
