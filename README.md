@@ -23,12 +23,9 @@ Discrete Comparator
     ngspice MainBoard/MainBoard.cir
     ```
 ## Simulation(s)
-### Alternating Signal via Inverting Input
-![variable upper threshold](MainBoard/images/variable_upper_threshold.png)
-![variable lower threshold](MainBoard/images/variable_lower_threshold.png)
-### Constant Signal via Inverting Input
-![constant upper threshold](MainBoard/images/constant_upper_threshold.png)
-![constant lower threshold](MainBoard/images/constant_lower_threshold.png)
+### Dual Comparator Mode
+![Dual Comparator Mode w/ Normalled Input Signal and Constant Upper and Lower Thresholds](MainBoard/images/dual_comp_norm_sig_const_upper_thres_const_lower_thres.png)
+![Dual Comparator Mode w/ Normallled Input Signal and Varring Upper Threshold and Constant Lower Threshold](MainBoard/images/dual_comp_norm_sig_var_upper_thres_const_lower_thres.png)
 ### Window Comparator Mode
-![constant upper and lower threshold](MainBoard/images/constant_upper_and_lower_threshold_window_comparator.png)
-![variable upper threshold](MainBoard/images/variable_upper_threshold_window_comparator.png)
+![Window Comparator Mode w/ Normalled Input Signal and Constant Upper and Lower Thresholds](MainBoard/images/win_comp_norm_sig_const_upper_thres_const_lower_thres.png)
+![Window Comparator Mode w/ Normalled Input Signal and Varying Upper Threshold and Constant Lower Thresold](MainBoard/images/win_comp_norm_sig_var_upper_thres_const_lower_thres.png)

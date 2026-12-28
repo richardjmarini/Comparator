@@ -1,7 +1,7 @@
 * No R_sleeve here — ground connection handled externally
 
-.subckt PJ398SM S SW T
+.subckt PJ398SM S SW T params: r_norm=1m
 
-R_normal  T SW  1m       ; SW always connected to T (no plug inserted)
+R_normal  T SW  {r_norm}; 1m= normalled (no plug), 1G= unnormalled (plug inserted)
 
 .ends
