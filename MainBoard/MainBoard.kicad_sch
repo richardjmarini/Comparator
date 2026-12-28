@@ -1883,6 +1883,142 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_SPST"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPST"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Single Pole Single Throw (SPST) switch"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "switch lever"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_SPST_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 0.254) (xy 1.524 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPST_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_BJT:BC557"
 			(pin_names
 				(offset 0)
@@ -2230,7 +2366,7 @@
 		)
 		(uuid "4a86bc94-057a-4c24-9a3d-1ada699093ff")
 	)
-	(text ".options method=gear gmin=1e-9 cshunt=1e-12 \n.options reltol=1e-2 abstol=1e-9 vntol=1e-6 \n.tran 20us 1s 0 20us\n.control\nrun\nplot V(\"/Input-1\") V(\"/Threshold-1\") V(\"/Output-1\") V(\"/InvertedOutput-1\") title Comparator-1 ylimit -12 12 ylabel Volts\nplot V(\"/Input-2\") V(\"/Threshold-2\") V(\"/Output-2\") V(\"/InvertedOutput-2\") title Comparator-2 ylimit -12 12 ylabel Volts\n.endc"
+	(text ".options method=gear gmin=1e-9 cshunt=1e-12 \n.options reltol=1e-2 abstol=1e-9 vntol=1e-6 \n* swr= window-comparator mode switch: 1m=closed (window mode), 1G=open (dual comparators)\n.param swr=1G\n.tran 20us 1s 0 20us\n.control\nrun\nplot V(\"/Input-1\") V(\"/Threshold-1\") V(\"/Output-1\") V(\"/InvertedOutput-1\") title Comparator-1 ylimit -12 12 ylabel Volts\nplot V(\"/Input-2\") V(\"/Threshold-2\") V(\"/Output-2\") V(\"/InvertedOutput-2\") title Comparator-2 ylimit -12 12 ylabel Volts\n.endc"
 		(exclude_from_sim no)
 		(at 113.538 144.78 0)
 		(effects
@@ -2346,6 +2482,12 @@
 		(uuid "629c04b7-82dc-4d60-a4fc-fd0b56ae0d0a")
 	)
 	(junction
+		(at 170.18 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73279ff9-cef5-4c6e-8241-15f9b005aa5b")
+	)
+	(junction
 		(at 67.31 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2374,6 +2516,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8f42c3ad-1365-42e0-adf3-d0f2c262766f")
+	)
+	(junction
+		(at 170.18 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94068b36-d246-47d5-89a9-aad663c080d3")
 	)
 	(junction
 		(at 41.91 66.04)
@@ -2761,7 +2909,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 78.74) (xy 172.72 78.74)
+			(xy 167.64 78.74) (xy 170.18 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3381,6 +3529,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 66.04) (xy 170.18 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "901765ce-c538-44cd-8175-00f66f174e24")
+	)
+	(wire
+		(pts
 			(xy 256.54 55.88) (xy 256.54 58.42)
 		)
 		(stroke
@@ -3398,6 +3556,16 @@
 			(type default)
 		)
 		(uuid "90691d02-88cc-4197-aa52-0aa0927b0629")
+	)
+	(wire
+		(pts
+			(xy 170.18 44.45) (xy 170.18 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "926aad57-931d-4ea1-827c-d45032991204")
 	)
 	(wire
 		(pts
@@ -3741,7 +3909,17 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 44.45) (xy 172.72 44.45)
+			(xy 170.18 44.45) (xy 172.72 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c98d42b5-c994-47a0-a543-e2fad01cef81")
+	)
+	(wire
+		(pts
+			(xy 167.64 44.45) (xy 170.18 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3868,6 +4046,16 @@
 			(type default)
 		)
 		(uuid "e16ba9a5-a0b3-4f66-b058-169e423dfea4")
+	)
+	(wire
+		(pts
+			(xy 170.18 78.74) (xy 172.72 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2dfbf2c-901d-4dd3-8e44-96da189c0f95")
 	)
 	(wire
 		(pts
@@ -9441,6 +9629,94 @@
 			(project "MainBoard"
 				(path "/352c6875-c6d9-4d1a-ab6d-2f7b57ab28ef"
 					(reference "V5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPST")
+		(at 170.18 60.96 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93a1c5b7-7a43-43e2-88f9-21038e86e2ed")
+		(property "Reference" "SW1"
+			(at 172.72 59.6899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Window Comparator Mode"
+			(at 172.72 62.2299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 170.18 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 170.18 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "R"
+			(at 170.18 60.96 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Params" "r={swr}"
+			(at 170.18 60.96 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "09d49664-b574-44ba-b7c5-b601585a244e")
+		)
+		(pin "2"
+			(uuid "6fc9cd93-d2de-49ff-b4f3-f6b872605b10")
+		)
+		(instances
+			(project "MainBoard"
+				(path "/352c6875-c6d9-4d1a-ab6d-2f7b57ab28ef"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
