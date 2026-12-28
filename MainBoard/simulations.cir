@@ -9,28 +9,38 @@
 .param j4_norm=1G j5_norm=1G j8_norm=1G j9_norm=1G
 
 .control
+shell mkdir -p plots
+set hcopydevtype=svg
+set hcopywidth=1200
+set hcopyheight=800
+set color0=black
+set color1=whote
+set color2=red
+set color3=green 
+set color4=blue
+set color5=yellow
 
 * Dual Comparators, All Jacks Normalled
 tran 20us 1s 0 20us
 alterparam sw1r=1m
 reset
-plot V("SIG_IN_A") V("/THRES_OFFSET_A") V("GATE_OUT_A") V("GATE_INV_A") title Dual_Comparator_A ylimit -12 12 ylabel Volts
-plot V("SIG_IN_B") V("/THRES_OFFSET_B") V("GATE_OUT_B") V("GATE_INV_B") title Dual_Comparator_B ylimit -12 12 ylabel Volts
+hardcopy plots/dual_comp_a_norm_high_low_offset.svg V("SIG_IN_A") V("/THRES_OFFSET_A") V("GATE_OUT_A") V("GATE_INV_A") title Dual_Comparator_A ylimit -12 12 ylabel Volts
+hardcopy plots/dual_comp_b_norm_high_low_offset.svg  V("SIG_IN_B") V("/THRES_OFFSET_B") V("GATE_OUT_B") V("GATE_INV_B") title Dual_Comparator_B ylimit -12 12 ylabel Volts
 
 * Window Comparator, All Jacks Normalled
 alterparam sw1r=1m
 reset
 tran 20us 1s 0 20us
-plot V("SIG_IN_A") V("/THRES_OFFSET_A") V("GATE_OUT_A") V("GATE_INV_A") title Window_Comparator_A ylimit -12 12 ylabel Volts
-plot V("SIG_IN_B") V("/THRES_OFFSET_B") V("GATE_OUT_B") V("GATE_INV_B") title Window_Comparator_B ylimit -12 12 ylabel Volts
+hardcopy plots/win_comp_a_norm_high_low_offset.svg V("SIG_IN_A") V("/THRES_OFFSET_A") V("GATE_OUT_A") V("GATE_INV_A") title Window_Comparator_A ylimit -12 12 ylabel Volts
+hardcopy plots/win_comp_b_norm_high_low_offset.svg V("SIG_IN_B") V("/THRES_OFFSET_B") V("GATE_OUT_B") V("GATE_INV_B") title Window_Comparator_B ylimit -12 12 ylabel Volts
 
 * Dual Comparators, Channel B Unnormalled
 alterparam sw1r=1G
 alterparam j7_norm=1G
 reset
 tran 20us 1s 0 20us
-plot V("SIG_IN_A") V("/THRES_OFFSET_A") V("GATE_OUT_A") V("GATE_INV_A") title Dual_Comparator_A ylimit -12 12 ylabel Volts
-plot V("SIG_IN_B") V("/THRES_OFFSET_B") V("GATE_OUT_B") V("GATE_INV_B") title Dual_Comparator_B ylimit -12 12 ylabel Volts
+hardcopy plots/dual_comp_a_unorm_high_low_offset.svg V("SIG_IN_A") V("/THRES_OFFSET_A") V("GATE_OUT_A") V("GATE_INV_A") title Dual_Comparator_A ylimit -12 12 ylabel Volts
+hardcopy plots/duao_comp_b_unorm_high_low_offset.svg V("SIG_IN_B") V("/THRES_OFFSET_B") V("GATE_OUT_B") V("GATE_INV_B") title Dual_Comparator_B ylimit -12 12 ylabel Volts
 
 
 .endc
