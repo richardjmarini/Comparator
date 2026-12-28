@@ -30,4 +30,5 @@ Discrete Comparator
 ![constant upper threshold](MainBoard/images/constant_upper_threshold.png)
 ![constant lower threshold](MainBoard/images/constant_lower_threshold.png)
 ### Window Comparator Mode
-![window_comparator screenshot](MainBoard/images/window_comparator_mode.png)
+![constant upper and lower threshold](MainBoard/images/constant_upper_and_lower_threshold_window_comparator.png)
+![variable upper threshold](MainBoard/images/variable_upper_threshold_window_comparator.png)
