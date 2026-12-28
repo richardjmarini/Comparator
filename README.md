@@ -24,10 +24,10 @@ Discrete Comparator
     ```
 ## Simulation(s)
 ### Alternating Signal via Inverting Input
-![variable_input screenshot](MainBoard/images/variable_input.png)
-![variable_input_inverted_output screenshot](MainBoard/images/variable_input_inverted_output.png)
+![variable upper threshold](MainBoard/images/variable_upper_threshold.png)
+![variable lower threshold](MainBoard/images/variable_lower_threshold.png)
 ### Constant Signal via Inverting Input
-![constant_input screenshot](MainBoard/images/constant_input.png)
-![constant_input_inverted_output screenshot](MainBoard/images/constant_input_inverted_output.png)
+![constant upper threshold](MainBoard/images/constant_upper_threshold.png)
+![constant lower threshold](MainBoard/images/constant_lower_threshold.png)
 ### Window Comparator Mode
 ![window_comparator screenshot](MainBoard/images/window_comparator_mode.png)
