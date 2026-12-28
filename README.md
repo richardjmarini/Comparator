@@ -3,8 +3,8 @@ Discrete Comparator
 
 ## Schematic
 ![schematic](MainBoard/images/main_schematic.png)
-![comparator circuit](MainBoard/images/schematic.png)
-![power supply](MainBoard/images/powersupply.png)
+![comparator circuit](MainBoard/images/coimparator_schematic.png)
+![power supply](MainBoard/images/powersupply_schematic.png)
 
 ## Runtime & Build
   - **Ubuntu/Debian**:
