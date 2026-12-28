@@ -9662,7 +9662,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "2MS1T1B1M2QES:SW_2MS1T1B1M2QES"
 			(at 170.18 60.96 0)
 			(effects
 				(font
