@@ -10401,7 +10401,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Pins" "1=+ 2=-"
+		(property "Sim.Pins" "1=P 2=N"
 			(at 59.69 172.72 0)
 			(effects
 				(font
@@ -10410,16 +10410,17 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "dc=0 ampl=12 f=3 td=0 theta=0 phase=0 ac=1"
-			(at 69.596 176.022 90)
+		(property "Sim.Device" "SUBCKT"
+			(at 59.69 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
-		(property "Sim.Type" "SIN"
+		(property "Sim.Library" "models/vsource_sw.lib"
 			(at 59.69 172.72 0)
 			(effects
 				(font
@@ -10428,13 +10429,21 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Device" "V"
+		(property "Sim.Name" "VSOURCE_SW"
 			(at 59.69 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Sim.Params" "mode=0 v1=5 v2=2 freq=3 rser={1e6 / j3_norm} "
+			(at 59.69 172.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -11430,7 +11439,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Pins" "1=+ 2=-"
+		(property "Sim.Pins" "1=P 2=N"
 			(at 59.69 185.42 0)
 			(effects
 				(font
@@ -11439,16 +11448,17 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "dc=0 ampl=12 f=3 td=0 theta=0 phase=0 ac=1"
-			(at 69.596 188.722 90)
+		(property "Sim.Device" "SUBCKT"
+			(at 59.69 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
-		(property "Sim.Type" "SIN"
+		(property "Sim.Library" "models/vsource_sw.lib"
 			(at 59.69 185.42 0)
 			(effects
 				(font
@@ -11457,13 +11467,21 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Device" "V"
+		(property "Sim.Name" "VSOURCE_SW"
 			(at 59.69 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Sim.Params" "mode=0 v1=-5 v2=2 freq=3 rser={1e6 / j6_norm}"
+			(at 59.69 185.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)

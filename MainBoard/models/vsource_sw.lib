@@ -1,0 +1,7 @@
+.subckt VSOURCE_SW P N params: mode=0 v1=0 v2=12 freq=3 td=100m tr=100m tf=100m pw=600m per=1 rser=1m
+Vsin  s1 N SIN({v1} {v2} {freq})
+Vpls  s2 N PULSE({v1} {v2} {td} {tr} {tf} {pw} {per})
+Bsel  int N V = {mode} ? V(s2,N) : V(s1,N)
+Rser  int P {rser}
+.ends VSOURCE_SW
+
