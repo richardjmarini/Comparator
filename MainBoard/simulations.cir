@@ -11,10 +11,12 @@
 .control
 shell mkdir -p plots
 set hcopydevtype=svg
+set svg_intopts ( 1280 800 16 0 1 2 0 )a
+set svg_stropts= (black Arial Arial )
 set hcopywidth=1200
 set hcopyheight=800
 set color0=black
-set color1=whote
+set color1=white
 set color2=red
 set color3=green 
 set color4=blue
@@ -40,7 +42,7 @@ alterparam j7_norm=1G
 reset
 tran 20us 1s 0 20us
 hardcopy plots/dual_comp_a_unorm_high_low_offset.svg V("SIG_IN_A") V("/THRES_OFFSET_A") V("GATE_OUT_A") V("GATE_INV_A") title Dual_Comparator_A ylimit -12 12 ylabel Volts
-hardcopy plots/duao_comp_b_unorm_high_low_offset.svg V("SIG_IN_B") V("/THRES_OFFSET_B") V("GATE_OUT_B") V("GATE_INV_B") title Dual_Comparator_B ylimit -12 12 ylabel Volts
+hardcopy plots/dual_comp_b_unorm_high_low_offset.svg V("SIG_IN_B") V("/THRES_OFFSET_B") V("GATE_OUT_B") V("GATE_INV_B") title Dual_Comparator_B ylimit -12 12 ylabel Volts
 
 
 .endc
