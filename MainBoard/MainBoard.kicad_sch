@@ -6188,7 +6188,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Pins" "1=+ 2=-"
+		(property "Sim.Pins" "1=P 2=N"
 			(at 60.96 144.78 0)
 			(effects
 				(font
@@ -6197,16 +6197,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Type" "PULSE"
-			(at 60.96 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "V"
+		(property "Sim.Device" "SUBCKT"
 			(at 60.96 144.78 0)
 			(effects
 				(font
@@ -6216,13 +6207,31 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "y1=-10  y2=10 td=100ms tr=100ms tf=100ms tw=600ms np=1"
+		(property "Sim.Params" "mode=1 v1=-10 v2=10 td=100m tr=400m tf=400m pw=1m per=0 rser=1m"
 			(at 132.334 148.082 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Sim.Library" "models/vsource_sw.lib"
+			(at 60.96 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "VSOURCE_SW"
+			(at 60.96 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10438,7 +10447,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "mode=0 v1=5 v2=2 freq=3 rser={1e6 / j3_norm} "
+		(property "Sim.Params" "mode=0 v1=0 v2=-3 freq=1 rser=\"{1e6 / j3_norm} \""
 			(at 59.69 172.72 90)
 			(effects
 				(font
@@ -11476,7 +11485,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "mode=0 v1=-5 v2=2 freq=3 rser={1e6 / j6_norm}"
+		(property "Sim.Params" "mode=0 v1=0 v2=3 freq=1 rser=\"{1e6 / j6_norm} \""
 			(at 59.69 185.42 90)
 			(effects
 				(font
@@ -12902,7 +12911,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Pins" "1=+ 2=-"
+		(property "Sim.Pins" "1=P 2=N"
 			(at 59.69 158.75 0)
 			(effects
 				(font
@@ -12911,16 +12920,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Type" "PULSE"
-			(at 59.69 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "V"
+		(property "Sim.Device" "SUBCKT"
 			(at 59.69 158.75 0)
 			(effects
 				(font
@@ -12930,13 +12930,31 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "y1=-10  y2=10 td=100ms tr=100ms tf=100ms tw=600ms np=1"
+		(property "Sim.Params" "mode=1 v1=-10 v2=10 td=50m tr=200m tf=200m pw=1m per=0 rser={1e6/j7_norm}"
 			(at 131.064 162.052 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Sim.Library" "models/vsource_sw.lib"
+			(at 59.69 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "VSOURCE_SW"
+			(at 59.69 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
