@@ -623,16 +623,20 @@
       "Root"
     ],
     [
-      "53fe062f-4a00-461a-aeab-8f6e5d0d03e8",
-      "Comparator_A"
-    ],
-    [
-      "db8f590d-63c1-489f-a9c8-ba7af9ba10fc",
+      "649b17ae-5897-46e7-a006-a757953ac9a9",
       "Comparator_B"
     ],
     [
-      "a32d4096-98d0-4ae1-9e53-91c41f554141",
+      "0457b2f1-4921-4686-b7dd-e2b93dd6fab7",
+      "ControlBoard"
+    ],
+    [
+      "f94ed831-b089-4bbc-acb6-848c2dc305d9",
       "PowerSupply"
+    ],
+    [
+      "0961e840-fc45-44dc-bc9a-b5867b4974df",
+      "Comparator_A"
     ]
   ],
   "text_variables": {}

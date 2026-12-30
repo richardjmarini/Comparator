@@ -7,14 +7,21 @@ Discrete Comparator
   <img src="MainBoard/plots/MainBoard.svg" width="85%" alt="Main Board">
 </p>
 
-### Discrete Comparator Sub-Circuit
+### ControlBoard
 <p align="center">
-  <img src="MainBoard/plots/Comparator.svg" width="85%" alt="Comparator Sub-Circuit">
+  <img src="MainBoard/plots/MainBoard-ControlBoard.svg" width="85%" alt="Main Board">
+
+### Discrete Comparator Sub-Circuits
+<p align="center">
+  <img src="MainBoard/plots/MainBoard-Comparator_A.svg" width="85%" alt="Comparator Sub-Circuit">
+</p>
+<p align="center">
+  <img src="MainBoard/plots/MainBoard-Comparator_B.svg" width="85%" alt="Comparator Sub-Circuit">
 </p>
 
 ### Power Supply
 <p align="center">
-  <img src="MainBoard/plots/PowerSupply.svg" width="85%" alt="Power Supply">
+  <img src="MainBoard/plots/MainBoard-PowerSupply.svg" width="85%" alt="Power Supply">
 </p>
 
 ## Runtime & Build

@@ -1,0 +1,275 @@
+.title KiCad schematic
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/1N4148.lib"
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/1N539x.lib"
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/BAT46.lib"
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/BC547.lib"
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/BC557.lib"
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/PJ398SM.lib"
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/YS5898PTO.lib"
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/ferrite_bead.lib"
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/led_dual_bidirectional.lib"
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/potentiometer.lib"
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/vsource_sw.lib"
+.include "/home/rmarini/Personal/Development/Comparator/MainBoard/models/zener.lib"
+.save all
+.probe alli
+.probe p(R6)
+.probe p(R5)
+.probe p(D9)
+.probe p(D12)
+.probe p(R11)
+.probe p(XD20)
+.probe p(XD19)
+.probe p(D11)
+.probe p(D10)
+.probe p(R8)
+.probe p(R7)
+.probe p(D17)
+.probe p(Q2)
+.probe p(R10)
+.probe p(D18)
+.probe p(D15)
+.probe p(D16)
+.probe p(XD26)
+.probe p(R14)
+.probe p(XD25)
+.probe p(XD24)
+.probe p(R13)
+.probe p(XD23)
+.probe p(Q1)
+.probe p(D13)
+.probe p(XD22)
+.probe p(XD21)
+.probe p(D14)
+.probe p(R9)
+.probe p(R12)
+.probe p(XV2)
+.probe p(XV3)
+.probe p(XV1)
+.probe p(XV4)
+.probe p(C4)
+.probe p(D8)
+.probe p(R4)
+.probe p(D7)
+.probe p(R3)
+.probe p(D6)
+.probe p(D5)
+.probe p(C2)
+.probe p(D4)
+.probe p(D1)
+.probe p(R2)
+.probe p(D2)
+.probe p(C1)
+.probe p(D3)
+.probe p(R1)
+.probe p(C3)
+.probe p(XJ13)
+.probe p(XJ14)
+.probe p(XRV3)
+.probe p(XJ17)
+.probe p(XD37)
+.probe p(R18)
+.probe p(XJ19)
+.probe p(XJ18)
+.probe p(XD36)
+.probe p(R17)
+.probe p(XJ16)
+.probe p(XD35)
+.probe p(R16)
+.probe p(XD38)
+.probe p(R19)
+.probe p(XJ12)
+.probe p(XJ11)
+.probe p(XRV2)
+.probe p(RSW1)
+.probe p(XFB2)
+.probe p(XF2)
+.probe p(XFB1)
+.probe p(XF1)
+.probe p(D32)
+.probe p(C9)
+.probe p(C8)
+.probe p(D31)
+.probe p(D33)
+.probe p(D34)
+.probe p(V6)
+.probe p(V5)
+.probe p(Q31)
+.probe p(C12)
+.probe p(Q32)
+.probe p(Q29)
+.probe p(R20)
+.probe p(Q19)
+.probe p(D39)
+.probe p(Q18)
+.probe p(XRV4)
+.probe p(C10)
+.probe p(C11)
+.probe p(Q21)
+.probe p(Q20)
+.probe p(D40)
+.probe p(Q22)
+.probe p(Q24)
+.probe p(Q23)
+.probe p(Q25)
+.probe p(Q28)
+.probe p(Q30)
+.probe p(Q27)
+.probe p(D42)
+.probe p(Q26)
+.probe p(D41)
+.probe p(Q16)
+.probe p(C7)
+.probe p(Q17)
+.probe p(Q14)
+.probe p(R15)
+.probe p(Q4)
+.probe p(D27)
+.probe p(Q3)
+.probe p(XRV1)
+.probe p(C5)
+.probe p(C6)
+.probe p(Q6)
+.probe p(Q5)
+.probe p(D28)
+.probe p(Q7)
+.probe p(Q9)
+.probe p(Q8)
+.probe p(Q10)
+.probe p(Q13)
+.probe p(Q15)
+.probe p(Q12)
+.probe p(D30)
+.probe p(Q11)
+.probe p(D29)
+.include "Simulation.cir"
+R6 /COMP_OUT_A Net-_D9-A_ 6.8k
+R5 /+v /COMP_OUT_A 1k
+D9 Net-_D9-A_ /+v 1N4148
+D12 /-v /COMP_OUT_A D1N4148
+R11 /COMP_OUT_A /GATE_OUT_A 1k
+XD20 GND Net-_D19-A_ ZENER vclamp=9.3
+XD19 /GATE_OUT_A Net-_D19-A_ ZENER
+D11 /COMP_OUT_A /+v D1N4148
+D10 Net-_D10-A_ /+v 1N4148
+R8 /COMP_OUT_B Net-_D10-A_ 6.8k
+R7 /+v /COMP_OUT_B 1k
+D17 Net-_D17-A_ /+v D1N4148
+Q2 /+v Net-_D10-A_ Net-_D17-A_ BC557
+R10 /-v Net-_D17-A_ 2.2k
+D18 /-v Net-_D17-A_ D1N4148
+D15 /COMP_OUT_B /+v D1N4148
+D16 /-v /COMP_OUT_B D1N4148
+XD26 GND Net-_D25-A_ ZENER
+R14 Net-_D17-A_ /GATE_INV_B 1k
+XD25 /GATE_INV_B Net-_D25-A_ ZENER
+XD24 GND Net-_D23-A_ ZENER vclamp=9.3
+R13 /COMP_OUT_B /GATE_OUT_B 1k
+XD23 /GATE_OUT_B Net-_D23-A_ ZENER vclamp=9.3
+Q1 /+v Net-_D9-A_ Net-_D13-A_ BC557
+D13 Net-_D13-A_ /+v D1N4148
+XD22 GND Net-_D21-A_ ZENER vclamp=9.3
+XD21 /GATE_INV_A Net-_D21-A_ ZENER vclamp=9.3
+D14 /-v Net-_D13-A_ D1N4148
+R9 /-v Net-_D13-A_ 2.2k
+R12 Net-_D13-A_ /GATE_INV_A 1k
+XV2 /THRES_CV_A GND VSOURCE_SW mode=0 v1=0 v2=-3 freq=1 rser={1e6 / j3_norm} 
+XV3 /THRES_CV_B GND VSOURCE_SW mode=0 v1=0 v2=3 freq=1 rser={1e6 / j6_norm} 
+XV1 /SIG_IN_B GND VSOURCE_SW mode=1 v1=-10 v2=10 td=50m tr=200m tf=200m pw=1m per=0 rser={1e6/j7_norm}
+XV4 /SIG_IN_A GND VSOURCE_SW mode=1 v1=-10 v2=10 td=100m tr=400m tf=400m pw=1m per=0 rser=1m
+C4 /THRES_CV_B GND 1u
+D8 /-v /Comparator_B/NonInvertingInput D1N4148
+R4 /THRES_CV_B /Comparator_B/NonInvertingInput 1k
+D7 /Comparator_B/NonInvertingInput /+v D1N4148
+R3 /SIG_IN_B /Comparator_B/InvertingInput 1k
+D6 /-v /Comparator_B/InvertingInput D1N4148
+D5 /Comparator_B/InvertingInput /+v D1N4148
+C2 /SIG_IN_B GND 1u
+D4 /-v /SIG_NORM_A D1N4148
+D1 /Comparator_A/InvertingInput /+v D1N4148
+R2 /THRES_CV_A /Comparator_A/InvertingInput 1k
+D2 /-v /Comparator_A/InvertingInput D1N4148
+C1 /SIG_IN_A GND 1u
+D3 /SIG_NORM_A /+v D1N4148
+R1 /SIG_IN_A /SIG_NORM_A 1k
+C3 /THRES_CV_A GND 1u
+XJ13 GND /SIG_NORM_A /SIG_IN_B PJ398SM r_norm={j7_norm}
+XJ14 GND /ControlBoard/THRES_OFFSET_B /THRES_CV_A PJ398SM r_norm={j6_norm}
+XRV3 /+v /ControlBoard/THRES_OFFSET_B /-v POT Rtot=100k w=0.4
+XJ17 GND /GATE_OUT_A /GATE_OUT_A PJ398SM r_norm={j4_norm}
+XD37 Net-_D37-KA_ /GATE_INV_A NC-D37-0 LED_Dual_Bidirectional
+R18 Net-_D37-KA_ GND 22k
+XJ19 GND unconnected-_J19-Pad2_ /GATE_OUT_B PJ398SM r_norm={J8_norm}
+XJ18 GND /GATE_INV_A /GATE_INV_A PJ398SM r_norm={j5_norm}
+XD36 Net-_D36-KA_ /GATE_OUT_A NC-D36-0 LED_Dual_Bidirectional
+R17 Net-_D36-KA_ GND 22k
+XJ16 GND /GATE_INV_B /GATE_INV_B PJ398SM r_norm={J9_norm}
+XD35 Net-_D35-KA_ /GATE_INV_B NC-D35-0 LED_Dual_Bidirectional
+R16 Net-_D35-KA_ GND 22k
+XD38 Net-_D38-KA_ /GATE_OUT_B NC-D38-0 LED_Dual_Bidirectional
+R19 Net-_D38-KA_ GND 22k
+XJ12 GND /SIG_IN_A /SIG_IN_A PJ398SM r_norm={j2_norm}
+XJ11 GND /ControlBoard/THRES_OFFSET_A /THRES_CV_A PJ398SM r_norm={j3_norm}
+XRV2 /+v /ControlBoard/THRES_OFFSET_A /-v POT Rtot=100k w=0.7
+RSW1 /COMP_OUT_A /COMP_OUT_B {sw1r}
+XFB2 Net-_F2-Pad1_ Net-_D32-A_ FERRITE_600R_100M
+XF2 Net-_F2-Pad1_ /PowerSupply/-PowerRail YS5898PTO
+XFB1 Net-_F1-Pad1_ Net-_D31-K_ FERRITE_600R_100M
+XF1 Net-_F1-Pad1_ /PowerSupply/+PowerRail YS5898PTO
+D32 Net-_D32-A_ GND 1N5394
+C9 GND Net-_D32-A_ 10u
+C8 Net-_D31-K_ GND 10u
+D31 GND Net-_D31-K_ 1N5394
+D33 Net-_D31-K_ /+v BAT46
+D34 /-v Net-_D32-A_ BAT46
+V6 /PowerSupply/-PowerRail GND PWL( 0 0 10m -12 ) 
+V5 /PowerSupply/+PowerRail GND PWL( 0 0 10m 12 ) 
+Q31 Net-_Q30-C_ Net-_Q28-C_ /-v BC547
+C12 /COMP_OUT_A Net-_C12-Pad2_ 1n
+Q32 /COMP_OUT_A Net-_Q30-C_ /-v BC547
+Q29 Net-_Q28-C_ Net-_Q23-C_ /-v BC547
+R20 /SIG_NORM_A Net-_C12-Pad2_ 100k
+Q19 /-v /SIG_NORM_A Net-_D39-K_ BC557
+D39 /SIG_NORM_A Net-_D39-K_ 1N4148
+Q18 Net-_D40-A_ /Comparator_A/InternalBias /+v BC557
+XRV4 /+v /Comparator_A/InternalBias GND POT Rtot=10k w=0.95
+C10 /+v GND 0.1u
+C11 GND /-v 0.1u
+Q21 Net-_Q20-C_ Net-_Q20-C_ /-v BC547
+Q20 Net-_Q20-C_ Net-_D39-K_ Net-_Q20-E_ BC557
+D40 Net-_D40-A_ Net-_D39-K_ 1N4148
+Q22 Net-_Q20-E_ /Comparator_A/InternalBias /+v BC557
+Q24 Net-_Q23-C_ Net-_Q20-C_ /-v BC547
+Q23 Net-_Q23-C_ /Comparator_A/InternalBias Net-_Q20-E_ BC557
+Q25 Net-_Q23-C_ Net-_D41-K_ Net-_Q20-E_ BC557
+Q28 Net-_Q28-C_ /Comparator_A/InternalBias /+v BC557
+Q30 Net-_Q30-C_ /Comparator_A/InternalBias /+v BC557
+Q27 /-v /Comparator_A/InvertingInput Net-_D41-K_ BC557
+D42 /Comparator_A/InvertingInput Net-_D41-K_ 1N4148
+Q26 Net-_D41-A_ /Comparator_A/InternalBias /+v BC557
+D41 Net-_D41-A_ Net-_D41-K_ 1N4148
+Q16 Net-_Q15-C_ Net-_Q13-C_ /-v BC547
+C7 /COMP_OUT_B Net-_C7-Pad2_ 1n
+Q17 /COMP_OUT_B Net-_Q15-C_ /-v BC547
+Q14 Net-_Q13-C_ Net-_Q10-C_ /-v BC547
+R15 /Comparator_B/NonInvertingInput Net-_C7-Pad2_ 100k
+Q4 /-v /Comparator_B/NonInvertingInput Net-_D27-K_ BC557
+D27 /Comparator_B/NonInvertingInput Net-_D27-K_ 1N4148
+Q3 Net-_D28-A_ /Comparator_B/InternalBias /+v BC557
+XRV1 /+v /Comparator_B/InternalBias GND POT Rtot=10k w=0.95
+C5 /+v GND 0.1u
+C6 GND /-v 0.1u
+Q6 Net-_Q5-C_ Net-_Q5-C_ /-v BC547
+Q5 Net-_Q5-C_ Net-_D27-K_ Net-_Q10-E_ BC557
+D28 Net-_D28-A_ Net-_D27-K_ 1N4148
+Q7 Net-_Q10-E_ /Comparator_B/InternalBias /+v BC557
+Q9 Net-_Q10-C_ Net-_Q5-C_ /-v BC547
+Q8 Net-_Q10-C_ /Comparator_B/InternalBias Net-_Q10-E_ BC557
+Q10 Net-_Q10-C_ Net-_D29-K_ Net-_Q10-E_ BC557
+Q13 Net-_Q13-C_ /Comparator_B/InternalBias /+v BC557
+Q15 Net-_Q15-C_ /Comparator_B/InternalBias /+v BC557
+Q12 /-v /Comparator_B/InvertingInput Net-_D29-K_ BC557
+D30 /Comparator_B/InvertingInput Net-_D29-K_ 1N4148
+Q11 Net-_D29-A_ /Comparator_B/InternalBias /+v BC557
+D29 Net-_D29-A_ Net-_D29-K_ 1N4148
+.end
