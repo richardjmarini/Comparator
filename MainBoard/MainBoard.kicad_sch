@@ -2607,7 +2607,7 @@
 		)
 		(uuid "4a86bc94-057a-4c24-9a3d-1ada699093ff")
 	)
-	(text ".include \"simulations.cir\""
+	(text ".include \"Simulation.cir\""
 		(exclude_from_sim no)
 		(at 53.34 137.16 0)
 		(effects

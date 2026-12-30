@@ -1,10 +1,21 @@
 # Comparator
 Discrete Comparator
 
-## Schematic
-![schematic](MainBoard/images/main_schematic.png)
-![comparator circuit](MainBoard/images/comparator_schematic.png)
-![power supply](MainBoard/images/powersupply_schematic.png)
+## Schematics
+### MainBoard
+<p align="center">
+  <img src="MainBoard/plots/MainBoard.svg" width="85%" alt="Main Board">
+</p>
+
+### Discrete Comparator Sub-Circuit
+<p align="center">
+  <img src="MainBoard/plots/Comparator.svg" width="85%" alt="Comparator Sub-Circuit">
+</p>
+
+### Power Supply
+<p align="center">
+  <img src="MainBoard/plots/PowerSupply.svg" width="85%" alt="Power Supply">
+</p>
 
 ## Runtime & Build
   - **Ubuntu/Debian**:
