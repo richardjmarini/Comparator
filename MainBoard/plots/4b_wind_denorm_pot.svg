@@ -1,0 +1,154 @@
+<?xml version="1.0" standalone="yes"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+  width="100%" height="100%" viewBox="0 0 1200 800"
+  style="fill: none; font-family: Helvetica;
+ font: Helvetica;
+">
+
+<!-- Creator: NGspice -->
+
+<rect x="0" y="0" width="1200" height="800" fill="black" stroke="none"/>
+<text stroke="none" fill="white" font-size="16" x="420" y="784">
+time
+</text>
+<text transform="rotate(-90, 20, 425)"  stroke="none" fill="white" font-size="16" x="20" y="425">
+Volts
+</text>
+<text stroke="none" fill="white" font-size="16" x="10" y="16">
+tran4: "4.B|Wind|Denorm|Pot"
+</text>
+<path stroke="white" d="M85 736l0 -672"/>
+<text stroke="none" fill="white" font-size="16" x="70" y="760">
+0.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M202 736l0 -672"/>
+<text stroke="none" fill="white" font-size="16" x="187" y="760">
+0.5
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M319 736l0 -672"/>
+<text stroke="none" fill="white" font-size="16" x="304" y="760">
+1.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M436 736l0 -672"/>
+<text stroke="none" fill="white" font-size="16" x="421" y="760">
+1.5
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M553 736l0 -672"/>
+<text stroke="none" fill="white" font-size="16" x="538" y="760">
+2.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M670 736l0 -672"/>
+<text stroke="none" fill="white" font-size="16" x="655" y="760">
+2.5
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M787 736l0 -672"/>
+<text stroke="none" fill="white" font-size="16" x="772" y="760">
+3.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M904 736l0 -672"/>
+<text stroke="none" fill="white" font-size="16" x="889" y="760">
+3.5
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M1021 736l0 -672"/>
+<text stroke="none" fill="white" font-size="16" x="1006" y="760">
+4.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M1138 736l0 -672"/>
+<text stroke="none" fill="white" font-size="16" x="1123" y="760">
+4.5
+</text>
+<text stroke="none" fill="white" font-size="16" x="720" y="784">
+ms
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 736l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="33" y="744">
+-12.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 680l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="33" y="688">
+-10.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 624l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="43" y="632">
+-8.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 568l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="43" y="576">
+-6.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 512l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="43" y="520">
+-4.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 456l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="43" y="464">
+-2.0
+</text>
+<path stroke="white" d="M85 400l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="43" y="408">
+-0.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 344l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="53" y="352">
+2.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 288l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="53" y="296">
+4.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 232l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="53" y="240">
+6.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 176l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="53" y="184">
+8.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 120l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="43" y="128">
+10.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M85 64l1053 0"/>
+<text stroke="none" fill="white" font-size="16" x="43" y="72">
+12.0
+</text>
+<text stroke="none" fill="white" font-size="16" x="10" y="32">
+V
+</text>
+<path stroke="red" d="M526 23l52 0"/>
+<text stroke="none" fill="white" font-size="16" x="588" y="32">
+v(sig_in_a)
+</text>
+<path stroke="red" d="M85 680l1045 0"/>
+<path stroke="green" d="M85 23l52 0"/>
+<text stroke="none" fill="white" font-size="16" x="147" y="32">
+v(sig_in_b)
+</text>
+<path stroke="green" d="M85 680l1045 0"/>
+<path stroke="blue" d="M526 39l52 0"/>
+<text stroke="none" fill="white" font-size="16" x="588" y="48">
+v(thres_cv_a)
+</text>
+<path stroke="blue" d="M85 481l292 0 4 -1 136 0 5 -1 103 0 4 -1 89 0 5 -1 70 0 5 -1 70 0 5 -1 61 0 4 -1 57 0 4 -1 52 0 4 -1 52 0 5 -1 18 0"/>
+<path stroke="yellow" d="M85 39l52 0"/>
+<text stroke="none" fill="white" font-size="16" x="147" y="48">
+v(thres_cv_b)
+</text>
+<path stroke="yellow" d="M85 556l390 0 5 -1 201 0 5 -1 149 0 5 -1 122 0 4 -1 108 0 5 -1 51 0"/>
+<path stroke="cyan" d="M526 55l52 0"/>
+<text stroke="none" fill="white" font-size="16" x="588" y="64">
+v(gate_out_b)
+</text>
+<path stroke="cyan" d="M85 406l6 0 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 5 -1 4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0"/>
+<path stroke="cyan" d="M335 372l4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 5 -1 4 -1 5 0 5 -1 4 -1 5 0 5 -1 4 -1 5 0 5 -1 4 -1 5 0 5 -1 4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1"/>
+<path stroke="cyan" d="M564 339l5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 5 -1 4 -1 5 0 5 -1 4 -1 5 0 5 -1 4 -1 5 0 5 -1 4 -1 5 0 5 -1 4 -1 5 0 5 -1 4 -1 5 0 5 -1 4 -1 5 0 5 -1 4 -1 5 0 10 -2 4 0 10 -2 4 0 10 -2"/>
+<path stroke="cyan" d="M789 307l4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 5 0 4 -1 5 -1 5 0 4 -1 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 4 0 10 -2 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1"/>
+<path stroke="cyan" d="M1055 269l5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 4 -1 5 -1 5 0 5 -1 4 -1 5 0 5 -1 4 -1"/>
+<path stroke="fuchsia" d="M85 55l52 0"/>
+<text stroke="none" fill="white" font-size="16" x="147" y="64">
+v(gate_inv_b)
+</text>
+<path stroke="fuchsia" d="M85 636l1045 0"/>
+</svg>
