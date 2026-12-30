@@ -33,12 +33,12 @@ Discrete Comparator
     ```
     kicad-cli sch export netlist \
         --format spice \
-        -o MainBoard/Comparator.cir \
+        -o MainBoard/MainBoard.cir \
         MainBoard/MainBoard.kicad_sch
     ```
   - **Run the Simulation**:
     ```
-    ngspice MainBoard/Comparator.cir
+    ngspice MainBoard/MainBoard.cir
     ```
 
 # Simulations
