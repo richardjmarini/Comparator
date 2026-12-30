@@ -36,33 +36,33 @@ In Dual Comparator Mode, the two comparators operate independently, each with it
 
 Signal A is normalled to Signal B. Both comparator thresholds are controlled by their respective potentiometers.
 
-![Simulation 1A - Dual Comparator, Normalled Input A, POT Threshold](plots/1a_dual_norm_pot.svg)
+![Simulation 1A - Dual Comparator, Normalled Input A, POT Threshold](MainBoard/plots/1a_dual_norm_pot.svg)
 
-![Simulation 1B - Dual Comparator, Normalled Input B, POT Threshold](plots/1b_dual_norm_pot.svg)
+![Simulation 1B - Dual Comparator, Normalled Input B, POT Threshold](MainBoard/plots/1b_dual_norm_pot.svg)
 
 ### 2. Denormalled Input Signals – POT Thresholds
 
 Signal A and Signal B operate independently. Both comparator thresholds are controlled by their respective potentiometers.
 
-![Simulation 2A - Dual Comparator, Denormalled Input A, POT Threshold](plots/2a_dual_denorm_pot.svg)
+![Simulation 2A - Dual Comparator, Denormalled Input A, POT Threshold](MainBoard/plots/2a_dual_denorm_pot.svg)
 
-![Simulation 2B - Dual Comparator, Denormalled Input B, POT Threshold](plots/2b_dual_denorm_pot.svg)
+![Simulation 2B - Dual Comparator, Denormalled Input B, POT Threshold](MainBoard/plots/2b_dual_denorm_pot.svg)
 
 ### 5. Normalled Input Signal – CV Thresholds
 
 Signal A is normalled to Signal B. The upper and lower thresholds are supplied by external voltage sources V5 and V3, respectively.
 
-![Simulation 5A - Dual Comparator, Normalled Input A, CV Threshold](plots/5a_dual_norm_cv.svg)
+![Simulation 5A - Dual Comparator, Normalled Input A, CV Threshold](MainBoard/plots/5a_dual_norm_cv.svg)
 
-![Simulation 5B - Dual Comparator, Normalled Input B, CV Threshold](plots/5b_dual_norm_cv.svg)
+![Simulation 5B - Dual Comparator, Normalled Input B, CV Threshold](MainBoard/plots/5b_dual_norm_cv.svg)
 
 ### 6. Denormalled Input Signals – CV Thresholds
 
 Signal A and Signal B operate independently. The upper and lower thresholds are supplied by external voltage sources V5 and V3, respectively.
 
-![Simulation 6A - Dual Comparator, Denormalled Input A, CV Threshold](plots/6a_dual_denorm_cv.svg)
+![Simulation 6A - Dual Comparator, Denormalled Input A, CV Threshold](MainBoard/plots/6a_dual_denorm_cv.svg)
 
-![Simulation 6B - Dual Comparator, Denormalled Input B, CV Threshold](plots/6b_dual_denorm_cv.svg)
+![Simulation 6B - Dual Comparator, Denormalled Input B, CV Threshold](MainBoard/plots/6b_dual_denorm_cv.svg)
 
 
 ## Window Comparator Mode
@@ -73,30 +73,30 @@ In Window Comparator Mode, the two comparators operate together to detect when a
 
 Signal A is normalled to Signal B. The upper and lower window thresholds are controlled by their respective potentiometers.
 
-![Simulation 3A - Window Comparator, Normalled Input A, POT Thresholds](plots/3a_wind_norm_pot.svg)
+![Simulation 3A - Window Comparator, Normalled Input A, POT Thresholds](MainBoard/plots/3a_wind_norm_pot.svg)
 
-![Simulation 3B - Window Comparator, Normalled Input B, POT Thresholds](plots/3b_wind_norm_pot.svg)
+![Simulation 3B - Window Comparator, Normalled Input B, POT Thresholds](MainBoard/plots/3b_wind_norm_pot.svg)
 
 ### 4. Denormalled Input Signals – POT Thresholds
 
 Signal A and Signal B operate independently. The upper and lower window thresholds are controlled by their respective potentiometers.
 
-![Simulation 4A - Window Comparator, Denormalled Input A, POT Thresholds](plots/4a_wind_denorm_pot.svg)
+![Simulation 4A - Window Comparator, Denormalled Input A, POT Thresholds](MainBoard/plots/4a_wind_denorm_pot.svg)
 
-![Simulation 4B - Window Comparator, Denormalled Input B, POT Thresholds](plots/4b_wind_denorm_pot.svg)
+![Simulation 4B - Window Comparator, Denormalled Input B, POT Thresholds](MainBoard/plots/4b_wind_denorm_pot.svg)
 
 ### 7. Normalled Input Signal – CV Thresholds
 
 Signal A is normalled to Signal B. The upper and lower window thresholds are supplied by external voltage sources V5 and V3, respectively.
 
-![Simulation 7A - Window Comparator, Normalled Input A, CV Thresholds](plots/7a_wind_norm_cv.svg)
+![Simulation 7A - Window Comparator, Normalled Input A, CV Thresholds](MainBoard/plots/7a_wind_norm_cv.svg)
 
-![Simulation 7B - Window Comparator, Normalled Input B, CV Thresholds](plots/7b_wind_norm_cv.svg)
+![Simulation 7B - Window Comparator, Normalled Input B, CV Thresholds](MainBoard/plots/7b_wind_norm_cv.svg)
 
 ### 8. Denormalled Input Signals – CV Thresholds
 
 Signal A and Signal B operate independently. The upper and lower window thresholds are supplied by external voltage sources V5 and V3, respectively.
 
-![Simulation 8A - Window Comparator, Denormalled Input A, CV Thresholds](plots/8a_wind_denorm_cv.svg)
+![Simulation 8A - Window Comparator, Denormalled Input A, CV Thresholds](MainBoard/plots/8a_wind_denorm_cv.svg)
 
-![Simulation 8B - Window Comparator, Denormalled Input B, CV Thresholds](plots/8b_wind_denorm_cv.svg)
+![Simulation 8B - Window Comparator, Denormalled Input B, CV Thresholds](MainBoard/plots/8b_wind_denorm_cv.svg)
