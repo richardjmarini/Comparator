@@ -2163,6 +2163,17 @@
 		)
 		(uuid "f1a0e467-feaf-47f5-8eff-65123bda5d36")
 	)
+	(hierarchical_label "SIG_NORM_B"
+		(shape input)
+		(at 133.35 78.74 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0787a986-ddc1-466c-9ed6-99e1c209e0ad")
+	)
 	(hierarchical_label "THRES_CV_B"
 		(shape input)
 		(at 229.87 101.6 180)
@@ -2228,17 +2239,6 @@
 			(justify right)
 		)
 		(uuid "1c57d6ce-0052-40dd-805e-2e36c4c47f8b")
-	)
-	(hierarchical_label "SIG_NORM_B"
-		(shape input)
-		(at 133.35 78.74 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1d643ce1-53b0-4513-9cf2-58ff27da91dc")
 	)
 	(hierarchical_label "COMP_OUT_B"
 		(shape input)
