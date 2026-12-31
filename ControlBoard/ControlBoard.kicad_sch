@@ -11,7 +11,7 @@
 		(company "R-mods")
 	)
 	(lib_symbols
-		(symbol "Connector:Conn_01x07_Pin"
+		(symbol "Connector:Conn_01x08_Pin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -27,8 +27,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x07_Pin"
-				(at 0 -10.16 0)
+			(property "Value" "Conn_01x08_Pin"
+				(at 0 -12.7 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -53,7 +53,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x07, script generated"
+			(property "Description" "Generic connector, single row, 01x08, script generated"
 				(at 0 0 0)
 				(effects
 					(font
@@ -88,7 +88,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "Conn_01x07_Pin_1_1"
+			(symbol "Conn_01x08_Pin_1_1"
 				(rectangle
 					(start 0.8636 7.747)
 					(end 0 7.493)
@@ -158,6 +158,17 @@
 				(rectangle
 					(start 0.8636 -7.493)
 					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -10.033)
+					(end 0 -10.287)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -241,6 +252,18 @@
 				(polyline
 					(pts
 						(xy 1.27 -7.62) (xy 0.8636 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -10.16) (xy 0.8636 -10.16)
 					)
 					(stroke
 						(width 0.1524)
@@ -369,6 +392,24 @@
 						)
 					)
 					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -10.16 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1555,6 +1596,10 @@
 		(uuid "f9a1fbec-7e30-4879-9810-99b219a64e74")
 	)
 	(no_connect
+		(at 229.87 104.14)
+		(uuid "287b9122-23f9-4497-a4f5-1d9834d628a2")
+	)
+	(no_connect
 		(at 190.5 100.33)
 		(uuid "86343584-0a9f-426a-b497-054926d70df7")
 	)
@@ -1770,7 +1815,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 104.14) (xy 229.87 104.14)
+			(xy 224.79 106.68) (xy 229.87 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2131,7 +2176,7 @@
 	)
 	(hierarchical_label "SIG_IN_B"
 		(shape input)
-		(at 74.93 91.44 0)
+		(at 74.93 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2164,7 +2209,7 @@
 	)
 	(hierarchical_label "+v"
 		(shape input)
-		(at 74.93 99.06 0)
+		(at 74.93 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2217,6 +2262,17 @@
 		)
 		(uuid "2a4cddc7-ca25-49f7-b2bd-0601ae306c49")
 	)
+	(hierarchical_label "SIG_NORM_B"
+		(shape input)
+		(at 74.93 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2b407de8-22b7-4b35-b04b-bee89437547b")
+	)
 	(hierarchical_label "GATE_INV_B"
 		(shape input)
 		(at 229.87 99.06 180)
@@ -2230,7 +2286,7 @@
 	)
 	(hierarchical_label "-v"
 		(shape input)
-		(at 74.93 101.6 0)
+		(at 74.93 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2395,7 +2451,7 @@
 	)
 	(hierarchical_label "COMP_OUT_B"
 		(shape input)
-		(at 74.93 96.52 0)
+		(at 74.93 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2406,7 +2462,7 @@
 	)
 	(hierarchical_label "COMP_OUT_A"
 		(shape input)
-		(at 74.93 93.98 0)
+		(at 74.93 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4136,7 +4192,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x07_Pin")
+		(lib_id "Connector:Conn_01x08_Pin")
 		(at 69.85 93.98 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -4145,15 +4201,15 @@
 		(dnp no)
 		(uuid "8c3b408c-4ec4-49d3-9729-34626b216ed7")
 		(property "Reference" "J10"
-			(at 71.12 79.756 0)
+			(at 76.708 83.058 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "Conn_01x07_Pin"
-			(at 76.962 82.55 0)
+		(property "Value" "Conn_01x08_Pin"
+			(at 67.564 94.996 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4178,7 +4234,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x07, script generated"
+		(property "Description" "Generic connector, single row, 01x08, script generated"
 			(at 69.85 93.98 0)
 			(effects
 				(font
@@ -4207,6 +4263,9 @@
 		)
 		(pin "6"
 			(uuid "dc7a6188-e4e8-4a60-9cf6-97aecffcd1e4")
+		)
+		(pin "8"
+			(uuid "cec8c58e-0d95-4068-9414-ba20f883ce06")
 		)
 		(instances
 			(project "MainBoard"
@@ -5276,7 +5335,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "r_norm={jgate_out_a}"
+		(property "Sim.Params" "r_norm={jthres_cv_b}"
 			(at 116.84 116.84 0)
 			(effects
 				(font
@@ -5311,7 +5370,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 224.79 104.14 0)
+		(at 224.79 106.68 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5320,7 +5379,7 @@
 		(dnp no)
 		(uuid "c99a778e-d95d-4220-a4ad-67bddd5da99e")
 		(property "Reference" "#PWR034"
-			(at 224.79 110.49 0)
+			(at 224.79 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5329,7 +5388,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 224.79 107.95 0)
+			(at 224.79 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5337,7 +5396,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 224.79 104.14 0)
+			(at 224.79 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5346,7 +5405,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 224.79 104.14 0)
+			(at 224.79 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5355,7 +5414,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 224.79 104.14 0)
+			(at 224.79 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5684,7 +5743,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x07_Pin")
+		(lib_id "Connector:Conn_01x08_Pin")
 		(at 234.95 96.52 0)
 		(mirror y)
 		(unit 1)
@@ -5694,7 +5753,7 @@
 		(dnp no)
 		(uuid "f4aebc48-f564-435e-9846-f802348a1f3f")
 		(property "Reference" "J21"
-			(at 231.902 81.28 0)
+			(at 225.044 85.598 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5702,8 +5761,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x07_Pin"
-			(at 219.71 85.344 0)
+		(property "Value" "Conn_01x08_Pin"
+			(at 237.49 89.916 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5729,7 +5788,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x07, script generated"
+		(property "Description" "Generic connector, single row, 01x08, script generated"
 			(at 234.95 96.52 0)
 			(effects
 				(font
@@ -5758,6 +5817,9 @@
 		)
 		(pin "6"
 			(uuid "1e6db2b6-b1d8-430c-ab93-587ae504d740")
+		)
+		(pin "8"
+			(uuid "8261fe9b-9328-4b3c-aa69-9c82fa1dffe8")
 		)
 		(instances
 			(project "MainBoard"

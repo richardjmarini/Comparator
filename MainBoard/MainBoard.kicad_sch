@@ -441,7 +441,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x07_Socket"
+		(symbol "Connector:Conn_01x08_Socket"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -457,8 +457,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x07_Socket"
-				(at 0 -10.16 0)
+			(property "Value" "Conn_01x08_Socket"
+				(at 0 -12.7 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -483,7 +483,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x07, script generated"
+			(property "Description" "Generic connector, single row, 01x08, script generated"
 				(at 0 0 0)
 				(effects
 					(font
@@ -518,7 +518,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "Conn_01x07_Socket_1_1"
+			(symbol "Conn_01x08_Socket_1_1"
 				(polyline
 					(pts
 						(xy -1.27 7.62) (xy -0.508 7.62)
@@ -594,6 +594,18 @@
 				(polyline
 					(pts
 						(xy -1.27 -7.62) (xy -0.508 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -10.16) (xy -0.508 -10.16)
 					)
 					(stroke
 						(width 0.1524)
@@ -679,6 +691,18 @@
 					(start 0 -8.128)
 					(mid -0.5058 -7.62)
 					(end 0 -7.112)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -10.668)
+					(mid -0.5058 -10.16)
+					(end 0 -9.652)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -806,6 +830,24 @@
 						)
 					)
 					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2326,6 +2368,12 @@
 		(uuid "ed7c4a63-df94-472b-9143-dc39c721205c")
 	)
 	(junction
+		(at 158.75 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "02dab916-b1e6-482a-8332-a33f2432644d")
+	)
+	(junction
 		(at 224.79 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2368,12 +2416,6 @@
 		(uuid "405d58ff-d0e5-4fe8-99bd-9fb6cba17600")
 	)
 	(junction
-		(at 158.75 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "53141dba-5b46-4e3d-bd6f-cc393e201744")
-	)
-	(junction
 		(at 130.81 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2384,6 +2426,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ffeb2db-6bc5-4695-b149-9842ffe7e60e")
+	)
+	(junction
+		(at 158.75 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "630771ca-b9a3-4f02-8a24-4d4c0a43c76a")
 	)
 	(junction
 		(at 238.76 134.62)
@@ -2452,12 +2500,6 @@
 		(uuid "c6e3295a-7aff-4b26-b2dc-1f4beeae10b6")
 	)
 	(junction
-		(at 158.75 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c741c872-022f-41f2-8164-d441e1c7f509")
-	)
-	(junction
 		(at 238.76 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2506,8 +2548,16 @@
 		(uuid "fbbe1111-6e77-4392-847e-6bfe5517a054")
 	)
 	(no_connect
+		(at 52.07 113.03)
+		(uuid "0dfede43-987e-4a55-ad31-f46b04fb9319")
+	)
+	(no_connect
 		(at 181.61 88.9)
 		(uuid "25c44d8e-8d93-4a31-81a5-b5bc80c5361a")
+	)
+	(no_connect
+		(at 74.93 115.57)
+		(uuid "e8a4a665-2a35-412c-8a1d-16128ce42412")
 	)
 	(wire
 		(pts
@@ -2621,16 +2671,6 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 120.65) (xy 158.75 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19c29a9b-0650-457c-ac65-89c15570f845")
-	)
-	(wire
-		(pts
 			(xy 45.72 77.47) (xy 52.07 77.47)
 		)
 		(stroke
@@ -2658,6 +2698,16 @@
 			(type default)
 		)
 		(uuid "1baeefc2-2e9f-49a1-9516-a4e5dd14b1ec")
+	)
+	(wire
+		(pts
+			(xy 158.75 60.96) (xy 158.75 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bfce6cc-584d-4db4-bac7-e929e95bb6df")
 	)
 	(wire
 		(pts
@@ -2831,7 +2881,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 113.03) (xy 52.07 113.03)
+			(xy 49.53 115.57) (xy 52.07 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3761,6 +3811,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 81.28) (xy 158.75 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c95a4138-bb30-4bf0-bae3-e817a75dd007")
+	)
+	(wire
+		(pts
 			(xy 43.18 137.16) (xy 43.18 140.97)
 		)
 		(stroke
@@ -3808,16 +3868,6 @@
 			(type default)
 		)
 		(uuid "cfaa5705-5fe7-4f3d-84db-16a4029a4138")
-	)
-	(wire
-		(pts
-			(xy 158.75 60.96) (xy 158.75 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1dcfee4-2cd1-40ca-9fa2-96c4c2aa80ca")
 	)
 	(wire
 		(pts
@@ -4170,7 +4220,7 @@
 		(uuid "1613d9c9-c91b-4a60-9285-d2ae657e37f5")
 	)
 	(label "+v"
-		(at 95.25 110.49 0)
+		(at 95.25 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4300,7 +4350,7 @@
 		(uuid "43952654-2a34-4f78-8b66-df4a9c87ecd2")
 	)
 	(label "-v"
-		(at 95.25 113.03 0)
+		(at 95.25 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4320,7 +4370,7 @@
 		(uuid "4d8da476-3dbc-4ce4-a686-62a96c978a17")
 	)
 	(label "COMP_OUT_A"
-		(at 95.25 105.41 0)
+		(at 95.25 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4410,7 +4460,7 @@
 		(uuid "6c177368-8925-48c4-a817-b2ffa0db7d8d")
 	)
 	(label "COMP_OUT_B"
-		(at 95.25 107.95 0)
+		(at 95.25 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4610,7 +4660,7 @@
 		(uuid "ae4b2c48-aa36-42d9-866d-911b2371a2a1")
 	)
 	(label "SIG_IN_B"
-		(at 95.25 102.87 0)
+		(at 95.25 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4650,7 +4700,7 @@
 		(uuid "b8993416-6212-4979-9fac-28a2c95b7c7c")
 	)
 	(label "SIG_NORM_B"
-		(at 158.75 139.7 180)
+		(at 158.75 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4709,6 +4759,16 @@
 		)
 		(uuid "d18d7121-8331-494e-b4e3-9f9b39876c1b")
 	)
+	(label "SIG_NORM_B"
+		(at 95.25 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5b39153-9bc4-41e7-9885-585cd17c43c3")
+	)
 	(label "GATE_OUT_A"
 		(at 45.72 67.31 180)
 		(effects
@@ -4740,7 +4800,7 @@
 		(uuid "ddd7be02-9d39-4362-b43b-a3471741fc37")
 	)
 	(label "SIG_NORM_A"
-		(at 158.75 80.01 180)
+		(at 158.75 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6035,7 +6095,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x07_Socket")
+		(lib_id "Connector:Conn_01x08_Socket")
 		(at 57.15 105.41 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -6044,15 +6104,15 @@
 		(dnp no)
 		(uuid "2ef391a7-8b18-4e78-bf16-d4318fd28e57")
 		(property "Reference" "J1"
-			(at 56.388 115.57 0)
+			(at 55.118 117.602 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "Conn_01x07_Socket"
-			(at 49.022 119.38 0)
+		(property "Value" "Conn_01x08_Socket"
+			(at 59.944 106.426 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6077,7 +6137,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x07, script generated"
+		(property "Description" "Generic connector, single row, 01x08, script generated"
 			(at 57.15 105.41 0)
 			(effects
 				(font
@@ -6106,6 +6166,9 @@
 		)
 		(pin "1"
 			(uuid "32e8a289-7bb7-43bc-bea2-29992bef258d")
+		)
+		(pin "8"
+			(uuid "ae55082b-bd51-4f45-957a-752cc561741a")
 		)
 		(instances
 			(project "MainBoard"
@@ -9066,7 +9129,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 49.53 113.03 0)
+		(at 49.53 115.57 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9075,7 +9138,7 @@
 		(dnp no)
 		(uuid "b74f0fb9-841a-4f24-ad61-acc1f5bc053e")
 		(property "Reference" "#PWR05"
-			(at 49.53 119.38 0)
+			(at 49.53 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9084,7 +9147,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.53 116.84 0)
+			(at 49.53 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9092,7 +9155,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 113.03 0)
+			(at 49.53 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9101,7 +9164,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 113.03 0)
+			(at 49.53 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9110,7 +9173,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 49.53 113.03 0)
+			(at 49.53 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10304,7 +10367,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x07_Socket")
+		(lib_id "Connector:Conn_01x08_Socket")
 		(at 90.17 105.41 0)
 		(mirror y)
 		(unit 1)
@@ -10314,7 +10377,7 @@
 		(dnp no)
 		(uuid "dca1597d-f820-4536-906a-54e44ea3bcdd")
 		(property "Reference" "J3"
-			(at 95.504 115.57 0)
+			(at 94.234 117.348 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10322,8 +10385,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x07_Socket"
-			(at 95.504 118.11 0)
+		(property "Value" "Conn_01x08_Socket"
+			(at 88.138 116.078 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10349,7 +10412,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x07, script generated"
+		(property "Description" "Generic connector, single row, 01x08, script generated"
 			(at 90.17 105.41 0)
 			(effects
 				(font
@@ -10378,6 +10441,9 @@
 		)
 		(pin "1"
 			(uuid "76290518-a65a-4f39-a8f2-39116f7d5923")
+		)
+		(pin "8"
+			(uuid "ace2af70-6741-41b2-a752-c17514a0a1aa")
 		)
 		(instances
 			(project "MainBoard"
