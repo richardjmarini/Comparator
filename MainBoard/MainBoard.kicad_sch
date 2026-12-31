@@ -2266,7 +2266,7 @@
 	)
 	(text "Bakers\nClamp"
 		(exclude_from_sim no)
-		(at 205.232 58.674 90)
+		(at 205.232 66.548 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2276,7 +2276,7 @@
 	)
 	(text "Pull-down\nResistor"
 		(exclude_from_sim no)
-		(at 213.106 141.478 90)
+		(at 210.312 141.224 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2286,7 +2286,7 @@
 	)
 	(text "Bakers\nClamp"
 		(exclude_from_sim no)
-		(at 204.978 117.348 90)
+		(at 205.74 125.222 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2317,7 +2317,7 @@
 	)
 	(text "Pull-down\nResistor"
 		(exclude_from_sim no)
-		(at 213.106 86.106 90)
+		(at 211.328 83.312 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2366,6 +2366,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "405d58ff-d0e5-4fe8-99bd-9fb6cba17600")
+	)
+	(junction
+		(at 158.75 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "53141dba-5b46-4e3d-bd6f-cc393e201744")
 	)
 	(junction
 		(at 130.81 96.52)
@@ -2612,6 +2618,16 @@
 			(type default)
 		)
 		(uuid "178a83f3-3ad4-49cf-95d7-9e7e9519ce13")
+	)
+	(wire
+		(pts
+			(xy 158.75 120.65) (xy 158.75 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19c29a9b-0650-457c-ac65-89c15570f845")
 	)
 	(wire
 		(pts
@@ -4633,6 +4649,16 @@
 		)
 		(uuid "b8993416-6212-4979-9fac-28a2c95b7c7c")
 	)
+	(label "SIG_NORM_B"
+		(at 158.75 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ba8d9c71-fbcb-4900-a961-5deb82e7b2aa")
+	)
 	(label "SIG_NORM_A"
 		(at 95.25 100.33 0)
 		(effects
@@ -4861,10 +4887,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "030082c2-269b-45f3-b4bc-c22b43052af6")
 		(property "Reference" "R9"
-			(at 219.71 80.0099 0)
+			(at 215.138 82.042 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4873,7 +4898,7 @@
 			)
 		)
 		(property "Value" "2.2k"
-			(at 219.71 82.5499 0)
+			(at 219.456 83.566 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5378,7 +5403,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "mode=1 v1=-10 v2=10 td=100m tr=400m tf=400m pw=1m per=0 rser=1m"
+		(property "Sim.Params" "mode=1 v1=-10 v2=10 td=100m tr=400m tf=400m pw=1m per=0 rser={1e6/jsig_in_a}"
 			(at 122.174 140.462 90)
 			(effects
 				(font
@@ -5793,7 +5818,7 @@
 			)
 		)
 		(property "Value" "BC557"
-			(at 220.218 72.644 90)
+			(at 207.772 74.422 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6615,7 +6640,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 212.09 116.84 90)
+			(at 212.598 118.618 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6954,7 +6979,7 @@
 		(dnp no)
 		(uuid "64983d9f-eff0-41a8-8e8c-55a109a14fb4")
 		(property "Reference" "D13"
-			(at 221.488 71.374 0)
+			(at 222.25 70.612 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7621,7 +7646,7 @@
 		(dnp no)
 		(uuid "83bc56c2-a9d3-41b1-96ac-f17951b789a6")
 		(property "Reference" "D14"
-			(at 221.488 81.534 0)
+			(at 222.504 79.756 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8590,7 +8615,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "mode=0 v1=0 v2=-3 freq=1 rser=\"{1e6 / j3_norm} \""
+		(property "Sim.Params" "mode=0 v1=0 v2=-3 freq=1 rser=\"{1e6 / jthres_cv_a} \""
 			(at 49.53 165.1 90)
 			(effects
 				(font
@@ -8760,7 +8785,7 @@
 		(dnp no)
 		(uuid "a52f8f31-121f-4543-be1f-8e3226f0e31d")
 		(property "Reference" "R3"
-			(at 143.764 99.06 90)
+			(at 139.446 94.234 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8768,7 +8793,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 143.764 101.6 90)
+			(at 139.7 99.06 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9015,7 +9040,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "mode=0 v1=0 v2=3 freq=1 rser=\"{1e6 / j6_norm} \""
+		(property "Sim.Params" "mode=0 v1=0 v2=3 freq=1 rser=\"{1e6 / jthres_cv_b} \""
 			(at 49.53 177.8 90)
 			(effects
 				(font
@@ -9248,10 +9273,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bdafa08f-bd36-4e74-b3de-ab7101d483de")
 		(property "Reference" "R10"
-			(at 219.71 138.4299 0)
+			(at 214.376 141.478 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9260,7 +9284,7 @@
 			)
 		)
 		(property "Value" "2.2k"
-			(at 219.71 140.9699 0)
+			(at 219.71 141.732 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9826,7 +9850,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 211.582 57.912 90)
+			(at 212.598 60.452 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10053,7 +10077,7 @@
 		(dnp no)
 		(uuid "d9afba93-f827-4760-a66d-ac93432cdfbc")
 		(property "Reference" "Q2"
-			(at 220.98 131.318 0)
+			(at 209.804 130.556 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10062,7 +10086,7 @@
 			)
 		)
 		(property "Value" "BC557"
-			(at 219.71 132.588 0)
+			(at 209.042 132.588 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10237,7 +10261,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "mode=1 v1=-10 v2=10 td=50m tr=200m tf=200m pw=1m per=0 rser={1e6/j7_norm}"
+		(property "Sim.Params" "mode=1 v1=-10 v2=10 td=50m tr=200m tf=200m pw=1m per=0 rser={1e6/jsig_in_b}"
 			(at 120.904 154.432 90)
 			(effects
 				(font
@@ -10375,7 +10399,7 @@
 		(dnp no)
 		(uuid "de726197-60ed-44eb-8964-06deb991af0b")
 		(property "Reference" "D18"
-			(at 227.584 138.938 0)
+			(at 222.504 137.922 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10384,7 +10408,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 221.996 135.89 0)
+			(at 227.33 136.652 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10762,7 +10786,7 @@
 		(dnp no)
 		(uuid "e7a65e94-978e-4fa2-a2d2-b84088fa8203")
 		(property "Reference" "D6"
-			(at 144.018 100.584 0)
+			(at 144.272 100.584 0)
 			(effects
 				(font
 					(size 1.27 1.27)

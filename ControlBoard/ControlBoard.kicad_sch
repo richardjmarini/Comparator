@@ -1549,12 +1549,6 @@
 		(uuid "c985bd5d-a85e-4ca3-898e-a413abd69abe")
 	)
 	(junction
-		(at 123.19 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf4d1392-4ff2-4e4e-8b55-eb372ccca89c")
-	)
-	(junction
 		(at 186.69 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1756,6 +1750,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 78.74) (xy 133.35 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d51a799-4fc6-4b0a-8ee5-62d283c41548")
+	)
+	(wire
+		(pts
 			(xy 116.84 128.27) (xy 130.81 128.27)
 		)
 		(stroke
@@ -1843,16 +1847,6 @@
 			(type default)
 		)
 		(uuid "799e37e5-c997-49cf-a177-3bb67bc41670")
-	)
-	(wire
-		(pts
-			(xy 123.19 83.82) (xy 123.19 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d6c4673-0448-4066-a194-c9544128473a")
 	)
 	(wire
 		(pts
@@ -2016,7 +2010,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 83.82) (xy 125.73 83.82)
+			(xy 123.19 85.09) (xy 125.73 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2043,6 +2037,16 @@
 			(type default)
 		)
 		(uuid "cb2343f0-85f2-49f7-8fac-626fd54e738e")
+	)
+	(wire
+		(pts
+			(xy 123.19 82.55) (xy 133.35 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1cbd99d-39e6-4e14-af2d-c134de875b51")
 	)
 	(wire
 		(pts
@@ -2093,16 +2097,6 @@
 			(type default)
 		)
 		(uuid "e1ce8ffd-ea64-41cb-80f8-7aabcc9e4100")
-	)
-	(wire
-		(pts
-			(xy 123.19 82.55) (xy 123.19 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef758db7-c9e1-448a-91f2-adc9a748e60b")
 	)
 	(label "THRES_OFFSET_A"
 		(at 129.54 60.96 0)
@@ -2189,6 +2183,17 @@
 			(justify right)
 		)
 		(uuid "1c57d6ce-0052-40dd-805e-2e36c4c47f8b")
+	)
+	(hierarchical_label "SIG_NORM_B"
+		(shape input)
+		(at 133.35 78.74 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1d643ce1-53b0-4513-9cf2-58ff27da91dc")
 	)
 	(hierarchical_label "COMP_OUT_B"
 		(shape input)
@@ -2357,7 +2362,7 @@
 	)
 	(hierarchical_label "SIG_IN_A"
 		(shape input)
-		(at 125.73 83.82 0)
+		(at 125.73 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2687,7 +2692,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "r_norm={J9_norm}"
+		(property "Sim.Params" "r_norm={jgate_inv_b}"
 			(at 195.58 125.73 0)
 			(effects
 				(font
@@ -2924,7 +2929,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "r_norm={j4_norm}"
+		(property "Sim.Params" "r_norm={jgate_out_a}"
 			(at 196.85 38.1 0)
 			(effects
 				(font
@@ -3089,7 +3094,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "r_norm={J8_norm}"
+		(property "Sim.Params" "r_norm={jgate_out_b}"
 			(at 198.12 97.79 0)
 			(effects
 				(font
@@ -3251,7 +3256,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "r_norm={j7_norm}"
+		(property "Sim.Params" "r_norm={jsig_in_b}"
 			(at 116.84 97.79 0)
 			(effects
 				(font
@@ -4431,7 +4436,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "r_norm={j5_norm}"
+		(property "Sim.Params" "r_norm={jgate_inv_a}"
 			(at 196.85 69.85 0)
 			(effects
 				(font
@@ -4888,7 +4893,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "r_norm={j3_norm}"
+		(property "Sim.Params" "r_norm={jthres_cv_a}"
 			(at 115.57 58.42 0)
 			(effects
 				(font
@@ -5271,7 +5276,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "r_norm={j6_norm}"
+		(property "Sim.Params" "r_norm={jgate_out_a}"
 			(at 116.84 116.84 0)
 			(effects
 				(font
@@ -5645,7 +5650,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "r_norm={j2_norm}"
+		(property "Sim.Params" "r_norm={jsig_in_a}"
 			(at 115.57 80.01 0)
 			(effects
 				(font
