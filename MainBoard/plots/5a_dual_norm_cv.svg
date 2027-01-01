@@ -17,7 +17,7 @@ time
 Volts
 </text>
 <text stroke="none" fill="white" font-size="16" x="10" y="16">
-tran5: "5.A|Dual|Norm|CV"
+tran5: "5.A|Dual|ANormB|CV"
 </text>
 <path stroke="white" d="M85 736l0 -672"/>
 <text stroke="none" fill="white" font-size="16" x="70" y="760">

@@ -17,7 +17,7 @@ time
 Volts
 </text>
 <text stroke="none" fill="white" font-size="16" x="10" y="16">
-tran3: "3.B|Wind|Norm|Pot"
+tran3: "3.B|Wind|ANormB|Pot"
 </text>
 <path stroke="white" d="M85 736l0 -672"/>
 <text stroke="none" fill="white" font-size="16" x="70" y="760">

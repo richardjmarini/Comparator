@@ -35,8 +35,8 @@ alterparam jthres_cv_a=1m
 alterparam jthres_cv_b=1m
 reset
 tran 20us 1s 0 20us
-hardcopy plots/1a_dual_norm_pot.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/GATE_OUT_A") V("/GATE_INV_A") title "1.A|Dual|Norm|Pot" ylimit -12 12 ylabel Volts
-hardcopy plots/1b_dual_norm_pot.svg V("/SIG_IN_B") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "1.B|Dual|Norm|Pot" ylimit -12 12 ylabel Volts
+hardcopy plots/1a_dual_norm_pot.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/GATE_OUT_A") V("/GATE_INV_A") title "1.A|Dual|ANormB|Pot" ylimit -12 12 ylabel Volts
+hardcopy plots/1b_dual_norm_pot.svg V("/SIG_IN_B") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "1.B|Dual|ANormB|Pot" ylimit -12 12 ylabel Volts
 
 * ==============================================================================
 * 2) Dual Comparator, Sig A Denormalled, Pot Thresholds
@@ -61,8 +61,8 @@ alterparam jthres_cv_a=1m
 alterparam jthres_cv_b=1m
 reset
 tran 20us 1s 0 20us
-hardcopy plots/3a_wind_norm_pot.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_A") V("/GATE_INV_A") title "3.A|Wind|Norm|Pot" ylimit -12 12 ylabel Volts
-hardcopy plots/3b_wind_norm_pot.svg V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "3.B|Wind|Norm|Pot" ylimit -12 12 ylabel Volts
+hardcopy plots/3a_wind_norm_pot.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_A") V("/GATE_INV_A") title "3.A|Wind|ANormB|Pot" ylimit -12 12 ylabel Volts
+hardcopy plots/3b_wind_norm_pot.svg V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "3.B|Wind|ANormB|Pot" ylimit -12 12 ylabel Volts
 
 * ==============================================================================
 * 4) Window Comparator, Sig A Denormalled, Pot Thresholds
@@ -87,8 +87,8 @@ alterparam jthres_cv_a=1G
 alterparam jthres_cv_b=1G
 reset
 tran 20us 1s 0 20us
-hardcopy plots/5a_dual_norm_cv.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/GATE_OUT_A") V("/GATE_INV_A") title "5.A|Dual|Norm|CV" ylimit -12 12 ylabel Volts
-hardcopy plots/5b_dual_norm_cv.svg V("/SIG_IN_B") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "5.B|Dual|Norm|CV" ylimit -12 12 ylabel Volts
+hardcopy plots/5a_dual_norm_cv.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/GATE_OUT_A") V("/GATE_INV_A") title "5.A|Dual|ANormB|CV" ylimit -12 12 ylabel Volts
+hardcopy plots/5b_dual_norm_cv.svg V("/SIG_IN_B") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "5.B|Dual|ANormB|CV" ylimit -12 12 ylabel Volts
 
 * ==============================================================================
 * 6) Dual Comparator, Sig A Denormalled, V3/V5 Thresholds
@@ -113,8 +113,8 @@ alterparam jthres_cv_a=1G
 alterparam jthres_cv_b=1G
 reset
 tran 20us 1s 0 20us
-hardcopy plots/7a_wind_norm_cv.svg V("/SIG_IN_A") V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_A") V("/GATE_INV_A") title "7.A|Wind|Norm|CV" ylimit -12 12 ylabel Volts
-hardcopy plots/7b_wind_norm_cv.svg V("/SIG_IN_A") V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "7.B|Wind|Norm|CV" ylimit -12 12 ylabel Volts
+hardcopy plots/7a_wind_norm_cv.svg V("/SIG_IN_A") V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_A") V("/GATE_INV_A") title "7.A|Wind|ANormB|CV" ylimit -12 12 ylabel Volts
+hardcopy plots/7b_wind_norm_cv.svg V("/SIG_IN_A") V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "7.B|Wind|ANormB|CV" ylimit -12 12 ylabel Volts
 
 * ==============================================================================
 * 8) Window Comparator, Sig A Denormalled, V3/V5 Thresholds
@@ -139,8 +139,8 @@ alterparam jthres_cv_a=1m
 alterparam jthres_cv_b=1m
 reset
 tran 20us 1s 0 20us
-hardcopy plots/9a_dual_norm_pot.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/GATE_OUT_A") V("/GATE_INV_A") title "9.A|Dual|Norm|Pot" ylimit -12 12 ylabel Volts
-hardcopy plots/9b_dual_norm_pot.svg V("/SIG_IN_B") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "9.B|Dual|Norm|Pot" ylimit -12 12 ylabel Volts
+hardcopy plots/9a_dual_norm_pot.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/GATE_OUT_A") V("/GATE_INV_A") title "9.A|Dual|BNormA|Pot" ylimit -12 12 ylabel Volts
+hardcopy plots/9b_dual_norm_pot.svg V("/SIG_IN_B") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "9.B|Dual|BNormA|Pot" ylimit -12 12 ylabel Volts
 
 * ==============================================================================
 * 10) Window Comparator, Sig B Normalled to Sig A, Pot Thresholds
@@ -152,8 +152,8 @@ alterparam jthres_cv_a=1m
 alterparam jthres_cv_b=1m
 reset
 tran 20us 1s 0 20us
-hardcopy plots/10a_wind_norm_pot.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_A") V("/GATE_INV_A") title "10.A|Wind|Norm|Pot" ylimit -12 12 ylabel Volts
-hardcopy plots/10b_wind_norm_pot.svg V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "10.B|Wind|Norm|Pot" ylimit -12 12 ylabel Volts
+hardcopy plots/10a_wind_norm_pot.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_A") V("/GATE_INV_A") title "10.A|Wind|BNormA|Pot" ylimit -12 12 ylabel Volts
+hardcopy plots/10b_wind_norm_pot.svg V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "10.B|Wind|BNormA|Pot" ylimit -12 12 ylabel Volts
 
 * ==============================================================================
 * 11) Dual Comparator, Sig B Normalled to Sig A, V3/V5 Thresholds
@@ -165,8 +165,8 @@ alterparam jthres_cv_a=1G
 alterparam jthres_cv_b=1G
 reset
 tran 20us 1s 0 20us
-hardcopy plots/11a_dual_norm_cv.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/GATE_OUT_A") V("/GATE_INV_A") title "11.A|Dual|Norm|CV" ylimit -12 12 ylabel Volts
-hardcopy plots/11b_dual_norm_cv.svg V("/SIG_IN_B") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "11.B|Dual|Norm|CV" ylimit -12 12 ylabel Volts
+hardcopy plots/11a_dual_norm_cv.svg V("/SIG_IN_A") V("/THRES_CV_A") V("/GATE_OUT_A") V("/GATE_INV_A") title "11.A|Dual|BNormA|CV" ylimit -12 12 ylabel Volts
+hardcopy plots/11b_dual_norm_cv.svg V("/SIG_IN_B") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "11.B|Dual|BNormA|CV" ylimit -12 12 ylabel Volts
 
 * ==============================================================================
 * 12) Window Comparator, Sig B Normalled to Sig A, V3/V5 Thresholds
@@ -178,7 +178,7 @@ alterparam jthres_cv_a=1G
 alterparam jthres_cv_b=1G
 reset
 tran 20us 1s 0 20us
-hardcopy plots/12a_wind_norm_cv.svg V("/SIG_IN_A") V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_A") V("/GATE_INV_A") title "12.A|Wind|Norm|CV" ylimit -12 12 ylabel Volts
-hardcopy plots/12b_wind_norm_cv.svg V("/SIG_IN_A") V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "12.B|Wind|Norm|CV" ylimit -12 12 ylabel Volts
+hardcopy plots/12a_wind_norm_cv.svg V("/SIG_IN_A") V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_A") V("/GATE_INV_A") title "12.A|Wind|BNormA|CV" ylimit -12 12 ylabel Volts
+hardcopy plots/12b_wind_norm_cv.svg V("/SIG_IN_A") V("/SIG_IN_B") V("/THRES_CV_A") V("/THRES_CV_B") V("/GATE_OUT_B") V("/GATE_INV_B") title "12.B|Wind|BNormA|CV" ylimit -12 12 ylabel Volts
 
 .endc
