@@ -484,10 +484,6 @@
       {
         "netclass": "Default",
         "pattern": "GND"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/SIG_NORM_B"
       }
     ]
   },
